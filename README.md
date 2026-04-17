@@ -31,4 +31,4 @@ To maintain the **Single Responsibility Principle**, the project is organized as
 ## 🏁 How to Run
 1. Clone this repository:
    ```bash
-   git clone [https://github.com/NomanUnseen/your-repo-name.git](https://github.com/NomanUnseen/your-repo-name.git)
+     git clone [https://github.com/NomanUnseen/recipe_app_task](https://github.com/NomanUnseen/recipe_app_task)
